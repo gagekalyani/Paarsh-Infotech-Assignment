@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Networking Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">Logo</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="friends.html">Friends</a></li>
+                <li><a href="messages.html">Messages</a></li>
+                <li><a href="notifications.html">Notifications</a></li>
+            </ul>
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Search...">
+            </div>
+            <button class="logout-btn">Logout</button>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main>
+        <!-- Stories Section (Horizontal Scroll) -->
+        <section class="stories-section">
+            <h2>Stories</h2>
+            <div class="stories-grid">
+                <!-- Stories will be rendered here by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Home Page Content (Main Feed and Sidebar) -->
+        <div class="home-content">
+            <!-- Main Feed Area -->
+            <main class="home-main">
+                <!-- Create Post Component -->
+                <section class="create-post">
+                    <h2>Create a New Post</h2>
+                    <textarea id="create-post-textarea" placeholder="What's on your mind?"></textarea>
+                    <div class="create-post-actions">
+                        <button id="add-image-btn">Add Image</button>
+                        <button id="add-video-btn">Add Video</button>
+                        <button id="add-feeling-btn">Feeling/Activity</button>
+                        <button id="create-post-btn">Post</button>
+                    </div>
+                </section>
+
+                <!-- User Feed Section -->
+                <section class="user-feed">
+                    <!-- User feed content will be rendered here by JavaScript -->
+                </section>
+            </main>
+
+            <!-- Home Page Sidebar -->
+            <aside class="home-sidebar">
+                <!-- Trending Topics Section -->
+                <aside class="trending-topics">
+                    <h2>Trending Topics</h2>
+                    <!-- Trending topics content goes here -->
+                </aside>
+
+                <!-- People You May Know Section -->
+                <aside class="people-you-may-know">
+                    <h2>People You May Know</h2>
+                    <!-- People you may know will be rendered here by JavaScript -->
+                </aside>
+            </aside>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-container">
+            <ul class="footer-links">
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Service</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+            <div class="social-media-icons">
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

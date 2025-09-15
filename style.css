@@ -1,0 +1,652 @@
+/* General Body and Font Styles */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    background-color: #f0f2f5;
+    color: #1c1e21;
+}
+
+/* Navigation Bar Styles */
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem;
+    background-color: #fff;
+    border-bottom: 1px solid #dddfe2;
+    height: 56px;
+}
+
+.logo a {
+    font-weight: bold;
+    text-decoration: none;
+    color: #1877f2;
+    font-size: 2rem;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #606770;
+    padding: 1rem;
+    display: block;
+}
+
+.nav-links li a:hover {
+    background-color: #f0f2f5;
+}
+
+.search-bar input {
+    border: 1px solid #dddfe2;
+    border-radius: 20px;
+    padding: 0.5rem 1rem;
+    background-color: #f0f2f5;
+}
+
+.logout-btn {
+    background-color: #1877f2;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Main Content Area Styles */
+main {
+    padding: 1rem;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+/* Footer Styles */
+footer {
+    background-color: #fff;
+    border-top: 1px solid #dddfe2;
+    margin-top: 2rem;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+
+.footer-links {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-right: 1rem;
+}
+
+.footer-links a, .social-media-icons a {
+    text-decoration: none;
+    color: #606770;
+}
+
+.social-media-icons a {
+    margin-left: 1rem;
+}
+
+/* Home Page Specific Styles */
+.home-content {
+    display: flex;
+    gap: 1rem;
+}
+
+.home-main {
+    flex-grow: 1;
+}
+
+.home-sidebar {
+    width: 300px;
+}
+
+/* Stories Section Styles */
+.stories-section {
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.stories-grid {
+    display: flex;
+    overflow-x: auto; /* Enable horizontal scrolling */
+    gap: 1rem;
+}
+
+.story {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100px; /* Fixed width for each story */
+}
+
+.story img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 3px solid #1877f2; /* Blue border for stories */
+    padding: 2px;
+}
+
+/* Create Post Component Styles */
+.create-post {
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.create-post textarea {
+    width: 100%;
+    border: 1px solid #dddfe2;
+    border-radius: 6px;
+    padding: 0.5rem;
+    min-height: 80px;
+    box-sizing: border-box;
+}
+
+.create-post-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0.5rem;
+}
+
+.create-post-actions button {
+    background-color: #e4e6eb;
+    color: #333;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.create-post-actions #create-post-btn {
+    background-color: #1877f2;
+    color: #fff;
+}
+
+/* User Feed Post Styles */
+.user-feed .post {
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.post .post-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.post .post-header img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.post .post-header .author {
+    font-weight: bold;
+}
+
+.post .post-content img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.post .post-actions {
+    display: flex;
+    justify-content: space-around;
+    border-top: 1px solid #dddfe2;
+    margin-top: 1rem;
+    padding-top: 0.5rem;
+}
+
+.post .post-actions button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #606770;
+    font-weight: bold;
+    padding: 0.5rem;
+}
+
+/* Comments Section Styles */
+.post .comments-section {
+    margin-top: 1rem;
+    border-top: 1px solid #dddfe2;
+    padding-top: 1rem;
+}
+
+.post .comment {
+    display: flex;
+    margin-bottom: 0.5rem;
+}
+
+.post .comment .author {
+    font-weight: bold;
+    margin-right: 0.5rem;
+}
+
+.post .add-comment {
+    display: flex;
+    margin-top: 1rem;
+}
+
+.post .add-comment input {
+    flex-grow: 1;
+    border: 1px solid #dddfe2;
+    border-radius: 20px;
+    padding: 0.5rem 1rem;
+    background-color: #f0f2f5;
+}
+
+.post .add-comment button {
+    background-color: #1877f2;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 0.5rem;
+}
+
+/* Trending Topics and People You May Know Styles */
+.trending-topics, .people-you-may-know {
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.people-you-may-know .person {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.people-you-may-know .person img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 1rem;
+}
+
+.people-you-may-know .person .add-friend-btn {
+    background-color: #e4e6eb;
+    color: #333;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: auto;
+}
+
+/* Profile Page Specific Styles */
+.profile-header {
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+}
+
+.profile-header img.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-right: 1.5rem;
+    border: 4px solid #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.profile-header .profile-info h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.profile-header .profile-info p {
+    margin: 0.5rem 0 0;
+    color: #606770;
+}
+
+.profile-content {
+    display: flex;
+    gap: 1rem;
+}
+
+.profile-sidebar {
+    width: 300px;
+}
+
+.profile-main {
+    flex-grow: 1;
+}
+
+.intro-section, .photos-section {
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.intro-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.intro-section li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.intro-section li .icon {
+    margin-right: 1rem;
+    font-size: 1.25rem;
+}
+
+.profile-photos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+    gap: 0.5rem;
+}
+
+.profile-photos-grid img {
+    width: 100%;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Friends List (General) and Profile Friends Grid Styles */
+.friends-list .friend, .messages-list .message, .notifications-list .notification {
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+}
+
+.friends-list .friend img, .messages-list .message img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-right: 1rem;
+}
+
+.profile-friends-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 1rem;
+}
+
+.profile-friends-grid .friend {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.profile-friends-grid .friend img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 0.5rem;
+}
+
+/* Friend Requests Section Styles */
+.friend-requests-list .friend-request {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.friend-requests-list .friend-request img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-right: 1rem;
+}
+
+.friend-requests-list .friend-request .actions button {
+    background-color: #e4e6eb;
+    color: #333;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 0.5rem;
+}
+
+.friend-requests-list .friend-request .actions .accept-btn {
+    background-color: #1877f2;
+    color: #fff;
+}
+
+/* All Friends Grid Styles */
+#search-friends-input {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #dddfe2;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    box-sizing: border-box;
+}
+
+.friends-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 1rem;
+}
+
+.friends-grid .friend {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.friends-grid .friend img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 0.5rem;
+}
+
+/* Messages Page Specific Styles (Messenger-like) */
+.messages-container {
+    display: flex;
+    height: calc(100vh - 112px); /* Adjust height to fit viewport */
+    background-color: #fff;
+}
+
+.conversations-sidebar {
+    width: 360px;
+    border-right: 1px solid #dddfe2;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-header {
+    padding: 1rem;
+    border-bottom: 1px solid #dddfe2;
+}
+
+.sidebar-header h2 {
+    margin: 0;
+}
+
+#search-conversations-input {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #dddfe2;
+    border-radius: 20px;
+    margin-top: 1rem;
+    box-sizing: border-box;
+}
+
+.conversations-list {
+    overflow-y: auto;
+    flex-grow: 1;
+}
+
+.conversation {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    cursor: pointer;
+}
+
+.conversation:hover {
+    background-color: #f0f2f5;
+}
+
+.conversation.active {
+    background-color: #e7f3ff;
+}
+
+.conversation img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 1rem;
+}
+
+.conversation .active-status {
+    width: 10px;
+    height: 10px;
+    background-color: #31a24c;
+    border-radius: 50%;
+    margin-left: auto;
+}
+
+.chat-area {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-header {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid #dddfe2;
+}
+
+.chat-header img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 1rem;
+}
+
+.chat-header .friend-name {
+    font-weight: bold;
+}
+
+.chat-messages {
+    flex-grow: 1;
+    padding: 1rem;
+    overflow-y: auto;
+}
+
+.chat-messages .message {
+    display: flex;
+    margin-bottom: 0.25rem;
+}
+
+.chat-messages .message.sent {
+    justify-content: flex-end;
+}
+
+.chat-messages .message .text {
+    padding: 0.75rem 1rem;
+    border-radius: 20px;
+    max-width: 70%;
+    position: relative;
+}
+
+.chat-messages .message .timestamp {
+    font-size: 0.75rem;
+    color: #606770;
+    margin: 0 0.5rem;
+}
+
+.chat-messages .message.sent .text {
+    background-color: #1877f2;
+    color: #fff;
+}
+
+.chat-messages .message.received .text {
+    background-color: #e4e6eb;
+}
+
+.send-message-form {
+    display: flex;
+    padding: 1rem;
+    border-top: 1px solid #dddfe2;
+}
+
+.send-message-form input {
+    flex-grow: 1;
+    border: none;
+    padding: 0.75rem 1rem;
+    border-radius: 20px;
+    background-color: #f0f2f5;
+}
+
+.send-message-form button {
+    background: none;
+    border: none;
+    color: #1877f2;
+    font-size: 1.5rem;
+    cursor: pointer;
+    margin-left: 1rem;
+}
+
+/* Notifications Page Specific Styles */
+.notifications-container .notification {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    cursor: pointer;
+}
+
+.notifications-container .notification.unread {
+    background-color: #e7f3ff;
+}
+
+.notifications-container .notification .icon {
+    margin-right: 1rem;
+    font-size: 1.5rem;
+}
